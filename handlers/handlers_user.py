@@ -36,7 +36,7 @@ main_kb = InlineKeyboardMarkup(inline_keyboard=[
     [InlineKeyboardButton(text="💳 Интеграция оплаты в бота", callback_data="case_payment")],
     [InlineKeyboardButton(text="🧠 Интеграция AI в бота", callback_data="case_ai")],
     [InlineKeyboardButton(text="🕒 Работа бота 24/7", callback_data="case_24_7")],
-    [InlineKeyboardButton(text="👤 Связаться со мной", url="https://t.me/AlekseiTGbot")]
+    [InlineKeyboardButton(text="👤 Связаться со мной", url="https://t.me/AltiBalti")]
 ])
 
 
